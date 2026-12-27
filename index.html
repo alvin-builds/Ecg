@@ -250,3 +250,9 @@
   <script src="script.js"></script>
 </body>
 </html>
+
+<script>
+  if (window.matchMedia('(pointer: coarse) and (orientation: portrait)').matches) {
+    document.getElementById('top').classList.add('hero-subpage');
+  }
+</script>
