@@ -161,4 +161,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
   startCountdown('2026-12-31T21:30:00+03:00', 'kesha', 'keshaCountdown', 'Crossover Kesha is Happening Now!');
   startCountdown('2027-01-04T05:30:00+03:00', 'fasting', 'fastingCountdown', '21 Days of Prayer & Fasting is Underway!');
+
+  /* ---------- 7. Mobile Hero Adjustment ---------- */
+  if (window.matchMedia('(pointer: coarse) and (orientation: portrait)').matches) {
+    document.getElementById('top')?.classList.add('hero-subpage');
+  }
 });
