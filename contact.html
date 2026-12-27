@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Connect with Ebenezer Church of Glory. Send a message, prayer request, or plan your first visit." />
+  <title>Contact &amp; Visit | Ebenezer Church of Glory</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <img src="images-logo.png" alt="Ebenezer Church of Glory Logo" class="logo-img" />
+        <span>Ebenezer Church of Glory</span>
+      </a>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="events.html" class="nav-link">Events</a></li>
+          <li><a href="ministries.html" class="nav-link">Ministries</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="contact.html" class="nav-link active">Contact</a></li>
+          <li><a href="#plan-visit" class="btn btn-primary nav-cta">Plan a Visit</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero hero-subpage">
+    <div class="hero-content fade-in">
+      <span class="hero-badge">We Would Love to Hear From You</span>
+      <h1>Connect With Ebenezer Church of Glory</h1>
+      <p>Have a question, prayer request, or planning your first Sunday visit? Reach out to our team below.</p>
+    </div>
+  </section>
+
+  <section class="section" id="plan-visit">
+    <div class="container">
+      <div class="card-grid-2">
+        <!-- FORM -->
+        <div class="form-card fade-in">
+          <span class="section-tag">Send a Message</span>
+          <h2 class="section-title" style="font-size:1.75rem;">Contact &amp; Prayer Requests</h2>
+          <p class="card-text">Fill out the form below and a member of our pastoral or hospitality team will get back to you promptly.</p>
+
+          <form id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="fullName" class="form-label">Full Name *</label>
+              <input type="text" id="fullName" name="name" class="form-control" placeholder="e.g. Sarah Mwangi" required />
+              <span class="error-msg" data-error-for="fullName"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email" class="form-label">Email Address *</label>
+              <input type="email" id="email" name="email" class="form-control" placeholder="e.g. sarah@example.com" required />
+              <span class="error-msg" data-error-for="email"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="phone" class="form-label">Phone / WhatsApp Number *</label>
+              <input type="tel" id="phone" name="phone" class="form-control" placeholder="e.g. 0712 345 678" required />
+              <span class="error-msg" data-error-for="phone"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="subject" class="form-label">How Can We Help? *</label>
+              <select id="subject" name="topic" class="form-control" required>
+                <option value="">Select a topic...</option>
+                <option value="Plan a Sunday Visit">Plan a Sunday Visit</option>
+                <option value="Submit a Prayer Request">Submit a Prayer Request</option>
+                <option value="Join a Ministry Team">Join a Ministry Team</option>
+                <option value="General Inquiry">General Inquiry</option>
+              </select>
+              <span class="error-msg" data-error-for="subject"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label">Your Message *</label>
+              <textarea id="message" name="message" rows="5" class="form-control" placeholder="Write your message or prayer request here..." required></textarea>
+              <span class="error-msg" data-error-for="message"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%;">Send Message</button>
+            <div class="form-feedback" id="contactFeedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+
+        <!-- ADDRESS + MAP -->
+        <div class="fade-in">
+          <div class="card" style="margin-bottom:1.5rem;">
+            <div class="card-body">
+              <span class="card-tag">Visit Us in Person</span>
+              <h3 class="card-title">Location &amp; Office Hours</h3>
+              <p class="card-text" style="margin-bottom:1.2rem;">
+                <strong>Sanctuary Address:</strong> Kenyatta Road, Next To Heshima Courts Near Basil Street<br />
+                <strong>Phone:</strong> +254 798 059 268<br />
+                <strong>Email:</strong> ebenezerchurchofglory@gmail.com<br />
+                <strong>Church Office:</strong> Wednesday, 12:00 PM – 4:30 PM
+              </p>
+              <a href="https://www.google.com/maps/search/?api=1&query=-1.1238037,37.0091448" target="_blank" rel="noopener" class="btn btn-outline">Get Directions</a>
+            </div>
+          </div>
+
+          <div class="map-wrapper">
+            <iframe
+              title="Ebenezer Church of Glory Location Map"
+              src="https://maps.google.com/maps?q=-1.1238037,37.0091448&z=16&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">
+            <img src="images-logo.png" alt="Ebenezer Church of Glory Logo" class="logo-img" />
+            <span>Ebenezer Church of Glory</span>
+          </div>
+          <p>Raising a Christ-centered community rooted in love, truth, and service along Kenyatta Road.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook"><svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+            <a href="#" class="social-link" aria-label="YouTube"><svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 00-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 00.5 6.2 31.5 31.5 0 000 12a31.5 31.5 0 00.5 5.8 3 3 0 002.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 002.1-2.1A31.5 31.5 0 0024 12a31.5 31.5 0 00-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg></a>
+            <a href="#" class="social-link" aria-label="Instagram"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+            <a href="https://www.tiktok.com/@ebenezer.church.of.glory" target="_blank" rel="noopener" class="social-link" aria-label="TikTok"><svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-5.2 1.74 2.89 2.89 0 012.31-4.64 2.93 2.93 0 01.88.13V9.4a6.84 6.84 0 00-1-.05A6.33 6.33 0 005 20.1a6.34 6.34 0 0010.86-4.43v-7a8.16 8.16 0 004.77 1.52v-3.4a4.85 4.85 0 01-1-.1z"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="ministries.html">Ministries</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact Info</h4>
+          <ul class="footer-links">
+            <li>Kenyatta Road, Basil Street Next To Heshima Court</li>
+            <li>Sundays: 9:30 AM &amp; 1:30 PM</li>
+            <li>ebenezerchurchofglory@gmail.com</li>
+            <li>+254 798 059 268</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Weekly Newsletter</h4>
+          <p>Receive encouragement, sermon notes, and event updates straight to your inbox.</p>
+          <form class="newsletter-form" id="newsletterForm" novalidate>
+            <input type="email" id="newsletterEmail" class="newsletter-input" placeholder="Your email address" required />
+            <button type="submit" class="btn btn-primary" style="padding:0.75rem 1.2rem;">Join</button>
+          </form>
+          <p class="newsletter-msg" id="newsletterMsg"></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Ebenezer Church of Glory. Located on Kenyatta Road. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">&uarr;</button>
+  <script src="script.js"></script>
+</body>
+</html>
