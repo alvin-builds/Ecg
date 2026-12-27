@@ -248,11 +248,10 @@
   <button class="back-to-top" id="backToTop" aria-label="Back to top">&uarr;</button>
 
   <script src="script.js"></script>
+  <script>
+    if (window.matchMedia('(pointer: coarse) and (orientation: portrait)').matches) {
+      document.getElementById('top')?.classList.add('hero-subpage');
+    }
+  </script>
 </body>
 </html>
-
-<script>
-  if (window.matchMedia('(pointer: coarse) and (orientation: portrait)').matches) {
-    document.getElementById('top').classList.add('hero-subpage');
-  }
-</script>
